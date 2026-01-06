@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+numpy
+scikit-learn
+spacy==3.8.11
